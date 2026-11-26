@@ -1,6 +1,6 @@
-# Sentral Software - Release Distribution
+# Sentral Systems - Release Distribution
 
-This repository contains release packages for Sentral software.
+This repository contains release packages for Sentral Systems software.
 
 ## ⚠️ IMPORTANT NOTICE
 
@@ -16,8 +16,8 @@ Download the latest version from the [Releases page](https://github.com/ThatJerr
 
 ## Licensing
 
-For licensing inquiries and purchases, contact: [your-email@domain.com]
+For licensing inquiries and purchases, contact: admin@sentral.systems
 
 ---
 
-© 2024 Sentral Software. All rights reserved.
+© 2026 Sentral Systems. All rights reserved.
